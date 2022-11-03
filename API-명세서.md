@@ -9,34 +9,31 @@ API 명세서
 ## member
 | Members | Descriptions |
 |--|--|
-| **POST** /api/member/signup | [회원가입](#회원가입-post-apimembersignup) | 
-| **POST** /api/member/login | [로그인](#로그인-post-apimemberlogin) | 
-| **POST** /api/member/reissue | [토큰 재발급](#로그아웃-post-apiauthmemberreissue) | 
-| **POST** /api/auth/member/logout | [로그아웃](#로그아웃-post-apiauthmemberlogout) | 
-
+| **POST** /bunjang/signup | [회원가입](#회원가입-bunjang-bunjangsignup) | 
+| **POST** /bunjang/login  | [로그인](#로그인-bunjang-bunjanglogin) | 
+| **POST** /bunjang/logout | [토큰 재발급](#로그아웃-bunjang-bunjanglogout) | 
 
 ## post
 | Posts | Descriptions |
 |--|--|
-| **GET** /api/post | [전체 게시글 조회](#전체글조회-get-apipost) | 
-| **GET** /api/post/{id} | [상세 게시글 조회](#상세글조회-get-apipostid) | 
-| **POST** /api/auth/post | [게시글 작성](#전체글작성-post-apiauthpost) | 
-| **PUT** /api/auth/post/{id} | [게시글 수정](#전체글수정-put-apiauthpostid) | 
-| **DELETE** /api/auth/post/{id} | [게시글 삭제](#전체글삭제-delete-apiauthpostid) | 
+| **GET** /bunjang/posts/get | [전체 게시글 조회](#전체글조회-get-postsget)   | 
+| **GET** /bunjang/posts/get/{postid} | [상세 게시글 조회](#상세글조회-get-bunjangpostspostid) | 
+| **POST** /bunjang/posts | [게시글 작성](#전체글작성-post-bunjangposts)  | 
+| **PUT** /bunjang/posts/{postid} | [게시글 수정](#전체글수정-put-bunjangposts) | 
+| **DELETE** /bunjang/posts/{postid} | [게시글 삭제](#전체글삭제-delete-bunjangposts) | 
 
 ## mypage
 | Posts | Descriptions |
 |--|--|
-| **GET** /api/auth/mypage | [마이페이지](#마이페이지-get-apiauthcommentcommentid) | 
+| **GET** /bunjang/myposts | [마이페이지](#마이페이지-get-bungjangmyposts) | 
 
 ## imageUpload
 | Posts | Descriptions |
 |--|--|
-| **POST** /api/auth/image | [이미지업로드](#이미지업로드-get-apiauthcommentcommentid) | 
+| **POST** /bunjang/file | [이미지업로드](#이미지업로드-get-bunjangfile) | 
 
 ### 회원가입 POST /api/member/signup
 - 프론트에서 이메일, 비밀번호, 이름을 보내줍니다.
-
 
 **Request parameters**
 | Parameter | Type | Description
