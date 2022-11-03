@@ -1,8 +1,8 @@
 API 명세서
 ## api
-| 멤버 | 포스트 | 마이페이지 |
-| :--------: | :--------: | :--------: | 
-| [member](#member) | [post](#post) |[mypage](#mypage) |
+| 멤버 | 포스트 | 마이페이지 | 검색 | 장바구니 | 카카오소셜로그인 |
+| :--------: | :--------: | :--------: | :--------: |:--------: |:--------: |
+| [member](#member) | [post](#post) |[mypage](#mypage) | [search](#search) | [collect](#collect) | [kakaoLogin](#kakaoLogin) |
 
 ---
 
